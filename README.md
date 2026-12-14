@@ -26,3 +26,29 @@ Leviathan2.0/
 ├── gui/                     # Additional UI components
 ├── dashboard/               # Dashboard modules
 └── providers/               # LLM / STT / TTS provider integrations
+Requirements
+OS: Windows (tested with CREATE_NO_WINDOW subprocess patch and UTF-8 console handling in main.py)
+
+Python: Python 3.10+ (3.11–3.15 64-bit)
+
+Dependencies: Packages listed in requirements.txt (PyQt6, sounddevice, numpy, google-genai, edge-tts, opencv-python, mss, psutil, etc.)
+
+Setup & Installation
+Open PowerShell and go to the project directory:
+
+PowerShell
+cd E:\Projects\Leviathan2.0
+Create and activate a virtual environment:
+
+PowerShell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+If PowerShell blocks script activation, run once:
+
+PowerShell
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+Upgrade pip and install requirements:
+
+PowerShell
+python -m pip install --upgrade pip
+pip install -r requirements.txt
