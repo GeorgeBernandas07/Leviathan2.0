@@ -2806,11 +2806,11 @@ class LeviathanLive:
                                                config=config) as session:
                 if is_christopher_profile(self._leviathan_voice) or self._leviathan_voice == "kokoro":
                     from memory.config_manager import get_provider_config
-                    from providers.engine_gemini_leviathan import GeminiLeviathanSession
+                    from providers.engine_gemini_ultron import GeminiLeviathanSession
 
                     try:
                         if is_christopher_profile(self._leviathan_voice):
-                            from providers.tts_leviathan_reference import LeviathanReferenceTTS
+                            from providers.tts_ultron_reference import LeviathanReferenceTTS
 
                             tts = (LeviathanReferenceTTS({"profile": self._leviathan_voice})
                                    if self._leviathan_voice != "deep_vocal" else LeviathanReferenceTTS())
